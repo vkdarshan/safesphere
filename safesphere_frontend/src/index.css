@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  /* This line makes Roboto the primary font, with backups for other systems. */
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* This sets a modern, professional background for the entire app. */
+  background: linear-gradient(135deg, #f5f7fa 0%, #e1e8f0 100%);
+  min-height: 100vh; /* Ensures the background covers the full screen */
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* A small reset to make sure our MUI components look perfect */
+* {
+  box-sizing: border-box;
+}
